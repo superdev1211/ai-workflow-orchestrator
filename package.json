@@ -1,0 +1,14 @@
+{
+  "name": "ai-workflow-orchestrator",
+  "version": "1.0.0",
+  "description": "Orchestration engine for multi-step AI agent workflows with retry and observability",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage",
+    "lint": "eslint src/"
+  },
+  "keywords": [],
+  "author": "superdev1211",
+  "license": "MIT"
+}
